@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Кінобібліотека</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Кінобібліотека</h1>
+
+    <form id="form">
+        <input id="title" placeholder="Назва" required>
+        <input id="director" placeholder="Режисер" required>
+        <input id="genre" placeholder="Жанр" required>
+        <input id="year" type="number" placeholder="Рік" required>
+        <button type="submit">Додати</button>
+    </form>
+
+    <div class="filters">
+        <select id="genreFilter"><option value="">Всі жанри</option></select>
+        <select id="sortFilter">
+            <option value="">Без сортування</option>
+            <option value="asc">За роком ↑</option>
+            <option value="desc">За роком ↓</option>
+        </select>
+        <button onclick="clearFilters()">Очистити</button>
+    </div>
+
+    <div id="movies"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
